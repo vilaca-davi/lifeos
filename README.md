@@ -61,11 +61,11 @@ Para a integração com Google Agenda, é necessário configurar credenciais OAu
 Console e posicionar o arquivo `google_credentials.json` na raiz do projeto (não versionado, por
 segurança). Veja o documento de arquitetura para o passo a passo completo.
 
-## Documentação do projeto
+## Dados e privacidade
 
-- [Documento de Visão](./LifeOS_Documento_de_Visao.md)
-- [Documento de Requisitos](./LifeOS_Documento_de_Requisitos.md)
-- [Documento de Arquitetura](./LifeOS_Documento_de_Arquitetura.md)
+O LifeOS pode guardar informações pessoais de estudos, tarefas e rotina. Use dados fictícios em demonstrações e mantenha o banco local, `.env`, `backup.json` e arquivos de autenticação fora do Git. O `.gitignore` exclui esses arquivos locais.
+
+A documentação de visão, requisitos e arquitetura citada em versões anteriores do README não está presente nesta versão do repositório.
 
 ## Roadmap
 
